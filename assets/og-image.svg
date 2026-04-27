@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <!-- Accent glow -->
+  <ellipse cx="200" cy="200" rx="400" ry="300" fill="rgba(168,255,62,0.04)"/>
+  <ellipse cx="1000" cy="500" rx="300" ry="200" fill="rgba(168,255,62,0.03)"/>
+  <!-- Logo -->
+  <text x="80" y="120" font-family="'Syne', Arial Black, sans-serif" font-weight="800" font-size="64" fill="#a8ff3e" letter-spacing="-2">MDM</text>
+  <text x="84" y="152" font-family="'DM Sans', Arial, sans-serif" font-size="18" fill="#444444" letter-spacing="2">MALM DIGITAL MARKETING</text>
+  <!-- Headline -->
+  <text x="80" y="300" font-family="'Syne', Arial Black, sans-serif" font-weight="800" font-size="88" fill="#f0f0f0" letter-spacing="-4">We make you</text>
+  <text x="80" y="400" font-family="'Syne', Arial Black, sans-serif" font-weight="800" font-size="88" fill="#a8ff3e" letter-spacing="-4">visible.</text>
+  <!-- Subline -->
+  <text x="80" y="480" font-family="'DM Sans', Arial, sans-serif" font-size="26" fill="#777777">Data-driven SEO &amp; digital marketing for Swedish businesses.</text>
+  <!-- CTA tag -->
+  <rect x="80" y="530" width="280" height="52" rx="8" fill="rgba(168,255,62,0.1)" stroke="rgba(168,255,62,0.3)" stroke-width="1"/>
+  <text x="170" y="563" font-family="'DM Sans', Arial, sans-serif" font-size="20" fill="#a8ff3e" font-weight="500">Free analysis →</text>
+  <!-- Chart decoration -->
+  <rect x="900" y="300" width="40" height="80"  rx="4" fill="#1a1a1a"/>
+  <rect x="952" y="260" width="40" height="120" rx="4" fill="#1a1a1a"/>
+  <rect x="1004" y="220" width="40" height="160" rx="4" fill="#1a1a1a"/>
+  <rect x="1056" y="160" width="40" height="220" rx="4" fill="#a8ff3e"/>
+  <rect x="900" y="384" width="196" height="1" fill="#242424"/>
+</svg>
